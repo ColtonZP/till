@@ -1,0 +1,33 @@
+import {
+  selectBill1,
+  selectBill5,
+  selectBill10,
+  selectBill20,
+  selectBill50,
+  selectBill100,
+  selectCent1,
+  selectCent5,
+  selectCent10,
+  selectCent25,
+  selectRoll1,
+  selectRoll5,
+  selectRoll10,
+  selectRoll25,
+} from "./store";
+
+export const denominations = [
+  { name: "bill100", label: "$100", selector: selectBill100 },
+  { name: "bill50", label: "$50", selector: selectBill50 },
+  { name: "bill20", label: "$20", selector: selectBill20 },
+  { name: "bill10", label: "$10", selector: selectBill10 },
+  { name: "bill5", label: "$5", selector: selectBill5 },
+  { name: "bill1", label: "$1", selector: selectBill1 },
+  { name: "cent25", label: "$0.25", selector: selectCent25 },
+  { name: "cent10", label: "$0.10", selector: selectCent10 },
+  { name: "cent5", label: "$0.05", selector: selectCent5 },
+  { name: "cent1", label: "$0.01", selector: selectCent1 },
+  { name: "roll25", label: "$0.25 roll ($10)", selector: selectRoll25 },
+  { name: "roll10", label: "$0.10 roll ($5)", selector: selectRoll10 },
+  { name: "roll5", label: "$0.05 roll ($2)", selector: selectRoll5 },
+  { name: "roll1", label: "$0.01 roll ($0.50)", selector: selectRoll1 },
+];
